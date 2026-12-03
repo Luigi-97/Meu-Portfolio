@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <header id="home">
+        <h1 class="titulo-Principal">
+            <figure>
+                <img src="imagens/cara.png" alt="Foto" class="rosto"> </img>
+            </figure>
+            Luigi Kauan Lara da Luz
+        </h1>
+    </header>
+
+    <section id="sidebar" class="sidebar">
+        <a class="closebtn" onclick="closeNav()">&times;</a>
+        <nav>
+            <a href="#home">Início</a>
+            <a href="#apresentacao">Apresentação</a>
+            <a href="#dados">Dados Pessoais</a>
+            <a href="#formacao">Formação Acadêmica</a>
+            <a href="#conhecimentos">Conhecimentos Técnicos</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#idiomas">Idiomas</a>
+        </nav>
+    </section>
+
+    <button class="openbtn" onclick="openNav()">☰</button>
+
+    <section id="apresentacao" class="descricao">
+        <h2 class="titulo-Sec">
+            Apresentação
+        </h2>
+        Tenho interesse em Design 2D e 3D, com foco na criação de assets, modelagem, animação e construção visual de
+        projetos criativos. Possuo experiência prática em ferramentas de produção artística e desenvolvimento de jogos,
+        permitindo integrar criatividade e técnica no processo de criação.
+        <p>Busco desenvolver trabalhos que unam estética, funcionalidade e identidade visual, criando experiências
+            visuais consistentes. Também possuo conhecimentos complementares em programação e desenvolvimento, o que
+            amplia minha compreensão sobre a integração entre arte e tecnologia.</p>
+        <p>Tenho facilidade para aprender novas ferramentas, colaborar em equipe e adaptar estilos visuais conforme as
+            necessidades de cada projeto.</p>
+        <p>Meu objetivo é seguir na área de desenvolvimento de jogos e/ou direcionar minha carreira para animação e/ou
+            dublagem.</p>
+    </section>
+
+    <section id="dados" class="descricao">
+        <h2 class="titulo-Sec">
+            Dados Pessoais
+        </h2>
+        • Nome completo: Luigi Kauan Lara da Luz
+        <p>• Data de nascimento: 09/07/2006</p>
+        <p>• Email: luigilkll@gmail.com</p>
+        <p>• Telefone: (41) 99669-8358</p>
+    </section>
+
+    <section id="Formacao" class="descricao">
+        <h2 class="titulo-Sec">
+            Formação Acadêmica
+        </h2>
+        • Ensino fundamental 2 - Colégio Estadual José Pioli - 19/02/2018 - 17/12/2021
+        <p>• Ensino Médio Regular - Colégio Estadual José Pioli - 28/02/2022 - 16/12/2022</p>
+        <p>• Ensino Médio Técnico - Instituto Federal do Paraná - 01/03/2023 - em andamento</p>
+    </section>
+
+    <section id="conhecimentos" class="descricao">
+        <h2 class="titulo-Sec">
+            Conhecimentos Técnicos
+        </h2>
+        • Modelagem e animação 3D utilizando Blender
+        <p>• Criação de Pixel Art, ilustração e assets 2D com Aseprite, Photopea e Inkscape</p>
+        <p>• Conhecimento em composição visual, identidade artística e edição de áudio</p>
+        <p>• Conhecimentos complementares em HTML, CSS, JavaScript, C# e C++</p>
+    </section>
+
+    <section id="experiencia" class="descricao">
+        <h2 class="titulo-Sec">
+            Experiência
+        </h2>
+        • Participei de um curso de libras ofertado pelo Instituto Federal do Paraná - 6 meses - 08/04/2024 - 28/10/2024
+        <p>
+        <details>
+            <summary>• Responsável pela parte do design artístico do projeto “Lost in Danger” no Instituto Federal do
+                Paraná - 6
+                meses - 24/06/2024 - 10/01/2025</summary>Jogo onde um astronauta cai em um planeta com vida e seu
+            objetivo é sobreviver e escapar
+        </details>
+        </p>
+        <p>• Responsável por parte do desenvolvimento do projeto “T.E.M.P.O.” Instituto Federal do Paraná - 3 meses -
+            25/03/2025 - 16/06/2025</p>
+        <p>• Responsável por parte da parte artística do projeto “Canções do Hawaii” Instituto Federal do Paraná - 1 ano
+            -
+            09/02/2026 - em andamento</p>
+        <p>• Catequista para o 1° nivel - 1 ano - 07/03/2026 - em andamento</p>
+    </section>
+
+    <section id="habilidades" class="descricao">
+        <h2 class="titulo-Sec">
+            Habilidades
+        </h2>
+        • Criação e adaptação de assets 2D e 3D para diferentes estilos visuais.</p>
+        <p>• Facilidade em transformar conceitos em elementos visuais funcionais.</p>
+        <p>• Organização criativa e atenção aos detalhes durante o processo artístico.</p>
+        <p>• Domínio de ferramentas para Pixel Art, modelagem 3D e edição de áudio.</p>
+    </section>
+
+    <section id="idiomas" class="descricao">
+        <h2 class="titulo-Sec">
+            Idiomas
+        </h2>
+        • Portugues - avançado (nativo)
+        <p>• Inglês - intermediário</p>
+        <p>• Espanhol - básico</p>
+    </section>
+
+    <section class="portfolio">
+        <h2>Meus Trabalhos</h2>
+
+        <div class="carousel-container">
+
+            <button class="arrow" onclick="mover(-1)">❮</button>
+
+            <div class="carousel-wrapper">
+
+                <div class="carousel" id="carousel">
+
+                    <div class="carousel-item">
+                        <img src="imagens/Lampada.png"
+                            data-descricao="Projeto de personagem 2D desenvolvido para conceito de jogo, focando em identidade visual, cores e expressões."
+                            onclick="abrirModal(this)">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagens/Box.png"
+                            data-descricao="Ambiente criado em 3D com foco em iluminação e composição visual para jogos."
+                            onclick="abrirModal(this)">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagens/LostInDanger.png"
+                            data-descricao="Pixel Art produzida para cenário de plataforma, utilizando estética retrô."
+                            onclick="abrirModal(this)">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagens/TEMPO.png"
+                            data-descricao="Modelagem de objeto 3D utilizando técnicas de detalhamento e texturização."
+                            onclick="abrirModal(this)">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagens/oodeKauai.png"
+                            data-descricao="Conceito visual para interface e assets de jogo."
+                            onclick="abrirModal(this)">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="imagens/Soccer.png" alt="Video Olympics Soccer"
+                            data-descricao="Adaptação web de um jogo de futebol inspirado em Video Olympics, desenvolvido com HTML, CSS e JavaScript. Clique para jogar."
+                            data-link="trabalhos/Video-Olympics-HTML/Soccer.html" onclick="abrirModal(this)">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="arrow" onclick="mover(1)">❯</button>
+
+        </div>
+    </section>
+
+
+    <!-- POPUP -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="fechar" onclick="fecharModal()">
+                &times;
+            </span>
+
+            <img id="modalImagem">
+
+            <p id="modalDescricao"></p>
+
+            <a id="modalLink" class="modal-jogar" href="#" target="_blank" rel="noopener noreferrer"
+                style="display: none;">
+                Jogar agora
+            </a>
+
+        </div>
+
+    </div>
+
+    <footer class="end">
+        Todos os direitos autorais resevados a Luigi Kauan Lara da Luz, 2026
+    </footer>
+
+    <script src="script/script.js"></script>
+
+</body>
+
+</html>
